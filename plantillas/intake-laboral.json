@@ -1,0 +1,602 @@
+{
+  "version": "2026-12-18",
+  "nombre": "Plantilla de intake laboral (trabajador y empresa)",
+  "descripcion": "Preguntas de primera entrevista para asuntos individuales de trabajo, extraídas de un caso real anonimizado (finiquito con relación simulada y sin alta en el IMSS).",
+  "etiquetas": {
+    "ley": "Lo que dice el texto legal.",
+    "criterio": "Criterio profesional del despacho; no es norma."
+  },
+  "secciones": [
+    {
+      "id": "relacion",
+      "titulo": "Relación de trabajo y quién es el patrón",
+      "trabajador": [
+        {
+          "clave": "quien_contrato",
+          "texto": "¿Quién te contrató, quién te daba instrucciones y a quién reportabas? ¿Cambió en algún momento?",
+          "tipo": "texto",
+          "porque": "La subordinación a cambio de un salario define la relación; se presume entre quien presta el trabajo y quien lo recibe.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 8, 20 y 21 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "quien_pagaba",
+          "texto": "¿Quién te pagaba: una empresa, tu jefe con dinero propio o un tercero? ¿De qué cuenta llegaban los depósitos?",
+          "tipo": "texto",
+          "porque": "Si un intermediario pagaba, la empresa beneficiaria también es patrón; la subcontratación de personal está prohibida.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 10, 2º párr., y 12 a 15 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "forma_comprobante",
+          "texto": "¿Facturabas (honorarios, RESICO) o recibías recibo de nómina? ¿A qué nombre y RFC? ¿Desde y hasta cuándo?",
+          "tipo": "texto",
+          "porque": "Facturar no excluye la relación laboral; la factura fija quién pagaba y desde cuándo.",
+          "etiqueta": "criterio",
+          "fundamento": "Arts. 20 y 21 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "contratos_firmados",
+          "texto": "¿Firmaste algún contrato (servicios, comisión, «vendedor», confidencialidad)? ¿Con quién, cuándo, cada cuánto se renovaba y tienes copia?",
+          "tipo": "texto",
+          "porque": "La falta de contrato escrito es imputable al patrón; los contratos por tiempo determinado solo proceden en los supuestos legales.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 26 y 35 a 39 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "indicios_subordinacion",
+          "texto": "¿Tenías horario fijo, pedías permisos, te podían descontar o sancionar?",
+          "tipo": "texto",
+          "porque": "Son los indicios de subordinación más fuertes ante el tribunal.",
+          "etiqueta": "criterio",
+          "fundamento": "Art. 20 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "herramientas_empresa",
+          "texto": "¿Usabas correo, equipo, oficina o cuentas de la empresa? ¿Aparecías en grupos o directorios internos con un puesto?",
+          "tipo": "texto",
+          "porque": "Prueban integración a la estructura de la empresa.",
+          "etiqueta": "criterio",
+          "fundamento": "Arts. 20 y 21 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "reconocimiento_escrito",
+          "texto": "¿Existe algún documento de la empresa que te llame colaborador, te fije puesto, horario o periodo de prueba? ¿Está firmado?",
+          "tipo": "texto",
+          "porque": "Un reconocimiento escrito firmado es la prueba de mayor peso.",
+          "etiqueta": "criterio",
+          "fundamento": "Arts. 20 y 39-A LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "razon_social_domicilio",
+          "texto": "¿Cuál es la razón social y el domicilio donde trabajabas? Si no la conoces, ¿nombre comercial y dirección?",
+          "tipo": "texto",
+          "porque": "Se puede demandar con el nombre comercial y el domicilio si se desconoce la razón social; define la competencia local o federal.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 527 y 712 LFT",
+          "clave_en_caso_origen": false
+        }
+      ],
+      "empresa": [
+        {
+          "clave": "figura_contratacion",
+          "texto": "¿Con qué figura se contrató a la persona (nómina, honorarios, servicios especializados)? Si es servicios especializados, ¿el proveedor tiene registro REPSE vigente?",
+          "tipo": "texto",
+          "porque": "La subcontratación de personal está prohibida; los servicios especializados requieren registro.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 12 a 15 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "control_y_asignaciones",
+          "texto": "¿Quién le daba instrucciones y fijaba horario? ¿Le asignaban correo, equipo o un puesto?",
+          "tipo": "texto",
+          "porque": "Si la respuesta es sí, la presunción de relación laboral es difícil de desvirtuar.",
+          "etiqueta": "criterio",
+          "fundamento": "Arts. 20 y 21 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "documentos_conservados",
+          "texto": "¿Qué documentos conserva: contratos, nóminas, controles de asistencia, recibos?",
+          "tipo": "texto",
+          "porque": "Si no los exhibe, se presumen ciertos los hechos que afirme el trabajador.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 784, 804 y 805 LFT",
+          "clave_en_caso_origen": false
+        }
+      ]
+    },
+    {
+      "id": "salario",
+      "titulo": "Fechas, salario y forma de pago",
+      "trabajador": [
+        {
+          "clave": "fecha_ingreso",
+          "texto": "¿Cuál fue tu primer día de trabajo? ¿Qué prueba lo acredita (mensajes, primer pago, primera publicación o entregable)?",
+          "tipo": "fecha",
+          "porque": "Fija antigüedad, vacaciones y aguinaldo; si se controvierte, la empresa debe probar la fecha de ingreso.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 76, 87 y 784 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "fecha_salida",
+          "texto": "¿Cuál fue o será tu último día? ¿Quién lo fijó?",
+          "tipo": "fecha",
+          "porque": "Cierra el cálculo proporcional y arranca los plazos de prescripción.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 516 a 518 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "salario_monto",
+          "texto": "¿Cuánto ganabas, cada cuánto te pagaban y es antes o después de impuestos (IVA, ISR)? ¿Hubo aumentos y desde cuándo?",
+          "tipo": "texto",
+          "porque": "El salario diario es la base de las prestaciones; el integrado, de la indemnización. Si facturaba, el IVA no forma parte del salario (criterio).",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 82, 84, 88 y 89 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "adeudos_descuentos",
+          "texto": "¿Te deben alguna quincena o te descontaron algo (retenciones, sanciones)? ¿Por qué?",
+          "tipo": "texto",
+          "porque": "Los descuentos al salario están limitados a los casos legales.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 110 y 784 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "otros_pagos",
+          "texto": "¿Recibías bonos, comisiones, vales u otros pagos fijos además del sueldo?",
+          "tipo": "texto",
+          "porque": "Integran el salario si son permanentes.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 84 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "aguinaldo_pagado",
+          "texto": "¿Te pagaron aguinaldo cada año? ¿Quién lo pagó y cómo?",
+          "tipo": "texto",
+          "porque": "15 días mínimo, antes del 20 de diciembre; lo no pagado prescribe en un año.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 87 y 516 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "ptu",
+          "texto": "¿Recibiste alguna vez reparto de utilidades (PTU)?",
+          "tipo": "texto",
+          "porque": "Se paga dentro de los 60 días siguientes a la fecha en que la empresa debe presentar su declaración anual; tiene tope individual.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 117, 122 y 127, fr. VIII LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "regimen_fiscal",
+          "texto": "¿En qué régimen fiscal estás inscrito (si facturabas)?",
+          "tipo": "texto",
+          "porque": "Define si los pagos del convenio pueden aprovechar las exenciones de ISR por salarios.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 93 LISR",
+          "clave_en_caso_origen": false
+        }
+      ],
+      "empresa": [
+        {
+          "clave": "ingreso_documentado",
+          "texto": "¿Qué fecha de ingreso consta en documentos (contrato, alta IMSS, primera nómina o factura)?",
+          "tipo": "texto",
+          "porque": "Si hay controversia, la carga de probar la fecha de ingreso y la antigüedad es de la empresa.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 784, frs. I y II LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "recibos_firmados",
+          "texto": "¿Hay recibos firmados de salario, aguinaldo, vacaciones y prima vacacional?",
+          "tipo": "texto",
+          "porque": "El pago de cada concepto lo prueba la empresa.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 784 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "ptu_ultimo_ejercicio",
+          "texto": "¿Se pagó PTU del último ejercicio y cuál fue la utilidad repartible?",
+          "tipo": "texto",
+          "porque": "Determina si hay adeudo de PTU.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 117 a 127 LFT",
+          "clave_en_caso_origen": false
+        }
+      ]
+    },
+    {
+      "id": "jornada",
+      "titulo": "Jornada, descansos y vacaciones",
+      "aviso_vigencia": "La reforma a la LFT publicada en el DOF el 1 de mayo de 2026 reduce la jornada máxima de forma gradual a 40 horas a partir de 2027 y obliga a registrar la jornada. Para hechos posteriores al 1 de enero de 2027, verificar el texto vigente de los arts. 61 y 66 a 68.",
+      "trabajador": [
+        {
+          "clave": "horario_real",
+          "texto": "¿Cuál era tu horario real (entrada, salida, comida) y qué días trabajabas? ¿Hacías home office?",
+          "tipo": "texto",
+          "porque": "Fija la jornada pactada y si hay tiempo extra.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 58 a 64 y 330-A LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "domingos_descansos",
+          "texto": "¿Trabajaste domingos o tu día de descanso? Lista con fecha, evento y horario de cada uno.",
+          "tipo": "texto",
+          "porque": "Domingo: prima de 25 %. Día de descanso trabajado: salario doble adicional. Prescribe a un año.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 69, 71, 73 y 516 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "descanso_obligatorio",
+          "texto": "¿Trabajaste días de descanso obligatorio (1 de enero, 16 de septiembre, 25 de diciembre, etc.)?",
+          "tipo": "texto",
+          "porque": "Se pagan con salario doble adicional.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 74 y 75 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "tiempo_extra",
+          "texto": "¿Trabajabas más de tu jornada o sábados fuera de tu horario? ¿Cuántas horas por semana?",
+          "tipo": "texto",
+          "porque": "Tiempo extra: doble las primeras 9 horas semanales, triple el excedente.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 66 a 68 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "vacaciones_disfrutadas",
+          "texto": "¿Cuántos días de vacaciones tomaste cada año? ¿Quedó por escrito que eran vacaciones?",
+          "tipo": "texto",
+          "porque": "12 días el primer año, aumentan con la antigüedad y se pagan proporcionales al terminar. Ausencias no documentadas como vacaciones se tratan como no disfrutadas (criterio).",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 76, 79 y 81 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "prima_vacacional",
+          "texto": "¿Te pagaron prima vacacional?",
+          "tipo": "texto",
+          "porque": "Mínimo 25 % sobre el salario de las vacaciones.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 80 LFT",
+          "clave_en_caso_origen": false
+        }
+      ],
+      "empresa": [
+        {
+          "clave": "registro_jornada",
+          "texto": "¿Existen controles de asistencia o registro de jornada?",
+          "tipo": "texto",
+          "porque": "La empresa debe conservarlos y probar la jornada cuando se reclama tiempo extra.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 784 y 804 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "constancias_vacaciones",
+          "texto": "¿Hay solicitudes o constancias firmadas de vacaciones disfrutadas y de su pago?",
+          "tipo": "texto",
+          "porque": "Prueba de vacaciones y prima vacacional.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 81 y 784 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "descanso_asignado",
+          "texto": "¿Qué día de descanso semanal tenía asignado la persona y consta por escrito?",
+          "tipo": "texto",
+          "porque": "Determina si procede el pago doble por descanso laborado.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 69 LFT",
+          "clave_en_caso_origen": false
+        }
+      ]
+    },
+    {
+      "id": "seguridad_social",
+      "titulo": "Seguridad social: IMSS, INFONAVIT y SAR",
+      "trabajador": [
+        {
+          "clave": "alta_imss",
+          "texto": "¿Te dieron de alta en el IMSS? ¿Desde qué fecha y con qué salario? (Verificar con el NSS.)",
+          "tipo": "texto",
+          "porque": "El patrón debe inscribir al trabajador y enterar cuotas; la omisión genera cuotas retroactivas, actualización, recargos y multas.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 12, fr. I, 15, frs. I y III, 304-A y 304-B LSS",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "conocimiento_omision",
+          "texto": "¿Alguna vez te hablaron de meterte al seguro social o a nómina? ¿Hay mensajes de eso?",
+          "tipo": "texto",
+          "porque": "Prueba que la empresa conocía la omisión; útil para negociar.",
+          "etiqueta": "criterio",
+          "fundamento": "Art. 15 LSS",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "afore_infonavit",
+          "texto": "¿Tienes cuenta en una AFORE y crédito o ahorro en el INFONAVIT?",
+          "tipo": "texto",
+          "porque": "Las aportaciones de vivienda (5 %) y de retiro debieron depositarse a nombre del trabajador.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 136 LFT; art. 29 LINFONAVIT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "eventos_salud",
+          "texto": "Durante la relación, ¿tuviste enfermedad, accidente, embarazo o incapacidad? ¿Quién pagó la atención?",
+          "tipo": "texto",
+          "porque": "Si no estaba inscrito, el patrón responde por las prestaciones que el IMSS habría otorgado.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 77 LSS",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "preferencia_ss",
+          "texto": "¿Prefieres una compensación en dinero o el alta con efectos retroactivos (semanas cotizadas)?",
+          "tipo": "texto",
+          "porque": "Decisión estratégica: la compensación es más rápida; el alta retroactiva suele requerir juicio.",
+          "etiqueta": "criterio",
+          "fundamento": "",
+          "clave_en_caso_origen": false
+        }
+      ],
+      "empresa": [
+        {
+          "clave": "inscripcion_actual",
+          "texto": "¿Está la persona inscrita y desde cuándo? ¿Coinciden fecha y salario registrados con los reales?",
+          "tipo": "texto",
+          "porque": "Determina la contingencia por omisión o subdeclaración.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 15 LSS",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "regularizacion",
+          "texto": "Si no lo está: ¿se estimaron con el SUA cuotas, actualización y recargos? ¿Se valora regularizar antes de una revisión?",
+          "tipo": "texto",
+          "porque": "La regularización suele costar menos que la multa más el adeudo determinado por la autoridad.",
+          "etiqueta": "criterio",
+          "fundamento": "Arts. 304-A y 304-B LSS",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "pagos_tercero",
+          "texto": "¿Hubo pagos a través de un tercero?",
+          "tipo": "texto",
+          "porque": "Posible subcontratación prohibida y pagos no deducibles.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 12 LFT; art. 15-D CFF",
+          "clave_en_caso_origen": false
+        }
+      ]
+    },
+    {
+      "id": "terminacion",
+      "titulo": "Terminación de la relación",
+      "trabajador": [
+        {
+          "clave": "forma_terminacion",
+          "texto": "¿Cómo terminó: renunciaste, te despidieron, te dejaron de dar trabajo o te pidieron irte?",
+          "tipo": "opcion",
+          "porque": "Renuncia: solo finiquito. Despido injustificado: 3 meses, prima de antigüedad y salarios vencidos hasta 12 meses.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 47, 48, 50 y 162 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "comunicacion_terminacion",
+          "texto": "¿A quién se lo dijiste o quién te lo dijo, qué día, por qué medio y quién estaba presente? ¿Hay mensajes?",
+          "tipo": "texto",
+          "porque": "La renuncia no requiere forma escrita, pero si la empresa la alega, debe probarla.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 784 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "causa_salida",
+          "texto": "¿Por qué te fuiste? ¿Hubo malos tratos, humillaciones, reducción de salario o cambios impuestos? ¿Quién lo presenció?",
+          "tipo": "texto",
+          "porque": "Si la causa es imputable al patrón, procede rescindir con 3 meses más 20 días por año; plazo de un mes.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 50, fr. II, 51, 52 y 517, fr. II LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "acoso_discriminacion",
+          "texto": "¿Hubo acoso u hostigamiento sexual, discriminación o algún trato por embarazo?",
+          "tipo": "texto",
+          "porque": "Son excepciones a la conciliación prejudicial obligatoria y pueden dar lugar a otras acciones.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 3 Bis, 133 y 685 Ter LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "retiro_accesos",
+          "texto": "¿Te quitaron accesos, equipo o te pidieron entregar bienes antes de tu fecha de salida? ¿Cuándo?",
+          "tipo": "texto",
+          "porque": "Puede indicar una separación anticipada impuesta por la empresa.",
+          "etiqueta": "criterio",
+          "fundamento": "Arts. 47 y 518 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "aviso_despido",
+          "texto": "Si te despidieron: ¿te entregaron aviso por escrito con la causa?",
+          "tipo": "si_no",
+          "porque": "La falta de aviso, por sí sola, presume que el despido fue injustificado.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 47, últimos párrafos LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "reinstalacion",
+          "texto": "¿Quieres volver a tu trabajo (reinstalación) o prefieres la indemnización?",
+          "tipo": "opcion",
+          "porque": "La empresa puede negarse a reinstalar en ciertos casos, pagando indemnizaciones adicionales.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 48 y 49 LFT",
+          "clave_en_caso_origen": false
+        }
+      ],
+      "empresa": [
+        {
+          "clave": "prueba_renuncia",
+          "texto": "¿Hay renuncia firmada, mensajes o testigos de la separación?",
+          "tipo": "texto",
+          "porque": "Sin prueba de la renuncia, la carga es de la empresa.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 784 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "aviso_entregado",
+          "texto": "Si se despidió: ¿se entregó el aviso escrito con la causa, o se presentó ante el Tribunal o el Centro de Conciliación dentro de los 5 días hábiles siguientes?",
+          "tipo": "texto",
+          "porque": "Sin aviso se presume injustificado.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 47 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "conflictos_previos",
+          "texto": "¿Hubo algún conflicto previo (quejas, discusiones, amonestaciones) que la persona pueda invocar como causa de rescisión?",
+          "tipo": "texto",
+          "porque": "Riesgo de rescisión imputable al patrón.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 51 LFT",
+          "clave_en_caso_origen": false
+        }
+      ]
+    },
+    {
+      "id": "oferta",
+      "titulo": "Oferta de la empresa y documentos firmados",
+      "trabajador": [
+        {
+          "clave": "oferta_recibida",
+          "texto": "¿Te ofrecieron algún pago? ¿Quién (nombre y puesto), cuánto, por escrito o verbal, con desglose?",
+          "tipo": "texto",
+          "porque": "Punto de partida de la negociación; revela la postura de la empresa.",
+          "etiqueta": "criterio",
+          "fundamento": "",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "documentos_por_firmar",
+          "texto": "¿Te pidieron firmar renuncia, finiquito, recibos o emitir una factura por tu salida? ¿Firmaste algo?",
+          "tipo": "texto",
+          "porque": "Es nula la renuncia de derechos; el convenio debe constar por escrito, con relación circunstanciada y desglose, y ratificarse.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 33 LFT",
+          "clave_en_caso_origen": true
+        },
+        {
+          "clave": "tramites_iniciados",
+          "texto": "¿Has iniciado algún trámite (PROFEDET, IMSS, solicitud de conciliación)?",
+          "tipo": "texto",
+          "porque": "La conciliación prejudicial es obligatoria salvo excepciones; la solicitud interrumpe la prescripción.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 521, 684-A y ss. y 685 Ter LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "resultado_esperado",
+          "texto": "¿Qué resultado esperas: dinero rápido, alta retroactiva, reinstalación, constancia de servicios?",
+          "tipo": "texto",
+          "porque": "Define si conviene convenio o juicio y el mínimo aceptable.",
+          "etiqueta": "criterio",
+          "fundamento": "Art. 132, fr. VIII LFT (constancia)",
+          "clave_en_caso_origen": false
+        }
+      ],
+      "empresa": [
+        {
+          "clave": "ofrecimientos",
+          "texto": "¿Qué se ha ofrecido y por qué vía?",
+          "tipo": "texto",
+          "porque": "Todo ofrecimiento sin reconocer hechos y cerrado con convenio ratificado.",
+          "etiqueta": "criterio",
+          "fundamento": "Art. 33 LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "solicitud_conciliacion",
+          "texto": "¿La persona ya presentó solicitud ante el Centro de Conciliación? ¿Cuándo es la audiencia?",
+          "tipo": "texto",
+          "porque": "Fija calendario y obligación de comparecer.",
+          "etiqueta": "ley",
+          "fundamento": "Arts. 684-A y ss. LFT",
+          "clave_en_caso_origen": false
+        },
+        {
+          "clave": "tratamiento_fiscal",
+          "texto": "¿Qué tratamiento fiscal tendrá el pago (CFDI de nómina con exenciones o factura)?",
+          "tipo": "texto",
+          "porque": "Afecta el neto y las exenciones aplicables.",
+          "etiqueta": "ley",
+          "fundamento": "Art. 93 LISR",
+          "clave_en_caso_origen": false
+        }
+      ]
+    }
+  ],
+  "plazos": [
+    {
+      "accion": "Rescisión por el trabajador",
+      "plazo": "1 mes",
+      "desde": "La fecha de la causa",
+      "fundamento": "Art. 517, fr. II LFT"
+    },
+    {
+      "accion": "Rescisión o despido por el patrón",
+      "plazo": "1 mes",
+      "desde": "Que conoce la causa",
+      "fundamento": "Art. 517, fr. I LFT"
+    },
+    {
+      "accion": "Acción por despido",
+      "plazo": "2 meses",
+      "desde": "El día siguiente a la separación",
+      "fundamento": "Art. 518 LFT"
+    },
+    {
+      "accion": "Aguinaldo, domingos, descansos, tiempo extra",
+      "plazo": "1 año",
+      "desde": "Que cada pago es exigible",
+      "fundamento": "Art. 516 LFT"
+    },
+    {
+      "accion": "Vacaciones",
+      "plazo": "1 año",
+      "desde": "Vencidos los 6 meses para disfrutarlas",
+      "fundamento": "Arts. 81 y 516 LFT"
+    },
+    {
+      "accion": "Interrupción de la prescripción",
+      "plazo": null,
+      "desde": "Presentación de la solicitud de conciliación",
+      "fundamento": "Art. 521 LFT"
+    }
+  ]
+}
